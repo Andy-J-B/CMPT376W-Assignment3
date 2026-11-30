@@ -44,8 +44,15 @@ Before using LogLens, make sure you have the following:
 
 ## Input format
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+LogLens expects a CSV file with these column headers:
+`timestamp,level,message`
+The accepted log levels are :
+
+- INFO
+- WARN
+- ERROR
+  The --level argument is optional. When it is not included, LogLens counts all records.
 
 ## Questions
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If you encounter a problem, describe what you were trying to do and what happened. Do not post private or sensitive log data publicly. If an example is needed, provide a sanitized, minimal example instead.
