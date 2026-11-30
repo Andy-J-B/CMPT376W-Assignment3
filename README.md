@@ -1,6 +1,13 @@
 # LogLens - find all your log problems fast
 
-LogLens is a really simple program that tells you what's happening in your logs. It is intended primarily for undergraduate computing students and new technical interns who have basic experience with CSV files and a terminal. It finds problems in your files, so you can use it to make decisions about your system. Your data is always 100% secure.
+LogLens is a really simple program that tells you what's happening in your logs. It is intended primarily for undergraduate computing students and new technical interns who have basic experience with CSV files and a terminal.
+
+LogLens:
+
+- reads CSV log files without modifying them
+- counts records at the INFO, WARN, or ERROR level
+- runs locally on your computer
+- does not transmit, upload, or store your input data outside your computer
 
 ## Requirements and things
 
