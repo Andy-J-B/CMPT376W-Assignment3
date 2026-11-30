@@ -23,15 +23,24 @@ Before using LogLens, make sure you have the following:
 
 ## Get started
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
+1. Get the repository
+   Download or clone the LogLens repository and open a terminal in the repository's root directory, where loglens.py is located.
+2. Run LogLens
+   To count records with the ERROR level, run:
 
-## Using the program
+   `python loglens.py --file data/sample_logs.csv --level ERROR`
 
-Run the following command after you have found the correct folder:
+   Expected output:
 
-`loglens --input mylog.csv --severity error`
+   `Records matching ERROR: 2`
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+   To count all records, omit the optional --level argument:
+
+   `python loglens.py --file data/sample_logs.csv`
+
+   Expected output:
+
+   `Records matching ALL: 6`
 
 ## Input format
 
