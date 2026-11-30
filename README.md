@@ -11,7 +11,15 @@ LogLens:
 
 ## Requirements and things
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+Before using LogLens, make sure you have the following:
+
+- Python 3.10 or newer
+- the LogLens repository
+- a CSV log file with these required column headers:
+  - timestamp
+  - level
+  - message
+    No pip installation or third-party Python packages are required.
 
 ## Get started
 
