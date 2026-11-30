@@ -4,9 +4,9 @@ This guide explains how to obtain the LogLens files, prepare your environment, a
 
 ## Things you need
 
-- Python 3.10 or newer, plus pip.
+- Python 3.10 or newer
 - LogLens repository
-- A CSV file containing logs from your computer or a work system.
+- A CSV file containing logs
 
 ## Getting the program
 
@@ -16,9 +16,9 @@ After downloading or cloning the repository, open a terminal and navigate to the
 
 Your commands should be run from this directory.
 
-## Running a check
+## Run LogLens
 
-First, take a CSV file from your logging system and put it in the project directory. LogLens expects a CSV file with these exact column headers : `timestamp,level,message`
+LogLens reads a CSV file specified by the required `--file` argument. LogLens expects the CSV file with these exact column headers : `timestamp,level,message`
 
 Running it is easy:
 
@@ -42,11 +42,11 @@ The accepted levels are:
 
 For example:
 
-`python loglens.py --file data/sample_logs.csv --level INFO`
+`python loglens.py --file data/sample_logs.csv --level ERROR`
 
 Expected output:
 
-`Records matching INFO: 2`
+`Records matching ERROR: 2`
 
 ## Troubleshooting
 

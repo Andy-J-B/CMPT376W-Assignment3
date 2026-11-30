@@ -9,7 +9,7 @@ LogLens:
 - runs locally on your computer
 - does not transmit, upload, or store your input data outside your computer
 
-## Requirements and things
+## Requirements
 
 Before using LogLens, make sure you have the following:
 
@@ -19,7 +19,8 @@ Before using LogLens, make sure you have the following:
   - timestamp
   - level
   - message
-    No pip installation or third-party Python packages are required.
+
+No pip installation or third-party Python packages are required.
 
 ## Get started
 
@@ -54,5 +55,13 @@ The accepted log levels are :
   The --level argument is optional. When it is not included, LogLens counts all records.
 
 ## Questions
+
+If you encounter a problem, describe what you were trying to do and what happened. Do not post private or sensitive log data publicly. If an example is needed, provide a sanitized, minimal example instead.
+
+## Detailed instructions
+
+For detailed instructions on obtaining the repository, running LogLens, and troubleshooting common problems, see [docs/INSTALL.md](docs/INSTALL.md).
+
+## Reporting a problem
 
 If you encounter a problem, describe what you were trying to do and what happened. Do not post private or sensitive log data publicly. If an example is needed, provide a sanitized, minimal example instead.
